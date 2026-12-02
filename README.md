@@ -2,6 +2,8 @@
 
 Design work from the Technion Analog Circuit Design course (2025 to 2026, final grade 94). I designed, simulated and laid out 7 analog blocks in Cadence Virtuoso on a 180nm CMOS process (1.8 V supply): current mirrors, single- and multi-stage amplifiers, an OTA, a Miller-compensated amplifier, common-mode feedback and a bandgap reference. Labs were done in pairs.
 
+**Results at a glance:** folded-cascode OTA with about 70 dB DC gain against a 55 dB spec and about 80 dB CMRR. Every device sized with gm/ID across tt, ss and ff corners.
+
 This repo shows my design method and results. It does not include the course assignments or graded solutions.
 
 ## Method: gm/ID sizing
